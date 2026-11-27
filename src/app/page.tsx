@@ -1,5 +1,7 @@
 import { About } from '@/components/About';
 import { Articles } from '@/components/Articles';
+import { PrivateArticles } from '@/components/PrivateArticles';
+import { Apps } from '@/components/Apps';
 import { Contact } from '@/components/Contact';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
@@ -16,6 +18,8 @@ export default function Home() {
       <main id="main">
         <Hero />
         <Articles />
+        <PrivateArticles />
+        <Apps />
         <About />
         <Quotes />
         <Spiritual />

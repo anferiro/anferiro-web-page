@@ -5,7 +5,9 @@
    "bio": "About",
    "articles": "Articles",
    "quotes": "Quotes",
-   "contact": "Contact"
+   "contact": "Contact",
+   "apps": "Apps",
+   "private": "Private"
   },
   "featured": {
    "label": "Latest Article"
@@ -21,7 +23,7 @@
    "motto": "\"Be a better version of myself every day\"",
    "purpose": "To inspire others, break barriers and build bridges that bear witness to excellence — teaching about Christ, Technology, Leadership and Life, while growing through every process and experience.",
    "name": "Andres Rincon",
-   "subtitle": "I help teams build better software through AI, architecture, and principled leadership.",
+   "subtitle": "Transforming Latin America's payments industry on two pillars: security and AI.",
    "description": "Based in fintech, committed to responsible AI adoption and turning complexity into clarity.",
    "readArticles": "Read Articles",
    "getInTouch": "Get In Touch"
@@ -152,6 +154,55 @@
    "footRead": "Read",
    "credit": "Photograph:",
    "legal": "© 2026 Andres Rincon"
+  },
+  "apps": {
+   "lead": "Tools I build and run.",
+   "status": "In development",
+   "observer": {
+    "title": "Observer",
+    "desc": "Watches the status pages of any provider, grouped into boards you define, and compares them over time: availability, incidents and recovery side by side. Subscribe email or Slack to a board and get notified when something changes. Today it observes status pages; more sources are on the way."
+   }
+  },
+  "private": {
+   "heading": "Private articles",
+   "lead": "Shared with people who have a reader key.",
+   "badge": "Private",
+   "items": {
+    "skills": {
+     "title": "Skills Hub",
+     "overview": "Curated agent skills (SKILL.md) for Claude Code and other agents: browse, read and download them, ready for ~/.claude/skills."
+    }
+   }
+  },
+  "unlock": {
+   "eyebrow": "Invitation only",
+   "lockedEyebrow": "Access paused",
+   "title": "Private article",
+   "lead": "This article is shared by invitation. Enter the reader key you received to open it.",
+   "label": "Reader key",
+   "show": "Show key",
+   "hide": "Hide key",
+   "submit": "Unlock article",
+   "busy": "Verifying your key…",
+   "wrong": "That key didn't work",
+   "wrongBody": "Check that you pasted the whole key. If it keeps failing, ask for a new invitation.",
+   "lockedTitle": "Too many attempts",
+   "lockedBody": "For your security, access from this connection is paused. You can try again when the timer ends.",
+   "lockedHint": "until you can try again",
+   "noKey": "No key?",
+   "request": "Request an invitation",
+   "requestBody": "Tell me who you are and what you would like to read.",
+   "successEyebrow": "Access granted",
+   "successTitle": "Welcome",
+   "successLead": "Opening the article. Your session lasts 12 hours on this device.",
+   "secure": "Encrypted connection",
+   "back": "Back to private articles",
+   "pitch": "Ideas worth",
+   "pitchEm": "sharing carefully.",
+   "pitchBody": "Drafts, internal frameworks and notes I share with a few people before they go public.",
+   "metaInvite": "Invitation",
+   "metaKey": "Personal key",
+   "metaSession": "12 h session"
   }
  },
  "es": {
@@ -160,7 +211,9 @@
    "bio": "Sobre mí",
    "articles": "Artículos",
    "quotes": "Enseñanzas",
-   "contact": "Contacto"
+   "contact": "Contacto",
+   "apps": "Apps",
+   "private": "Privados"
   },
   "featured": {
    "label": "Último Artículo"
@@ -176,7 +229,7 @@
    "motto": "\"Ser una mejor versión de mí mismo cada día\"",
    "purpose": "Inspirar a otros, romper barreras y crear puentes que den testimonio de excelencia y me permitan enseñar de Cristo, Tecnología, Liderazgo y la Vida, mientras crezco en cada proceso y experiencia.",
    "name": "Andres Rincon",
-   "subtitle": "Ayudo a equipos a construir mejor software a través de IA, arquitectura y liderazgo con principios.",
+   "subtitle": "Transformando la industria de pagos en Latinoamérica sobre dos pilares: la seguridad y la inteligencia artificial.",
    "description": "Con base en fintech, comprometido con la adopción responsable de IA y con convertir la complejidad en claridad.",
    "readArticles": "Leer Artículos",
    "getInTouch": "Contactarme"
@@ -307,6 +360,55 @@
    "footRead": "Leer",
    "credit": "Fotografía:",
    "legal": "© 2026 Andres Rincon"
+  },
+  "apps": {
+   "lead": "Herramientas que construyo y opero.",
+   "status": "En desarrollo",
+   "observer": {
+    "title": "Observer",
+    "desc": "Vigila las páginas de estado de cualquier proveedor, agrupadas en tableros que tú defines, y las compara en el tiempo: disponibilidad, incidentes y recuperación lado a lado. Suscribe correo o Slack a un tablero y recibe avisos cuando algo cambia. Hoy observa páginas de estado; vienen más fuentes."
+   }
+  },
+  "private": {
+   "heading": "Artículos privados",
+   "lead": "Compartidos con quienes tienen una clave de lector.",
+   "badge": "Privado",
+   "items": {
+    "skills": {
+     "title": "Skills Hub",
+     "overview": "Skills de agente curadas (SKILL.md) para Claude Code y otros agentes: explóralas, léelas y descárgalas listas para ~/.claude/skills."
+    }
+   }
+  },
+  "unlock": {
+   "eyebrow": "Solo con invitación",
+   "lockedEyebrow": "Acceso en pausa",
+   "title": "Artículo privado",
+   "lead": "Este artículo se comparte por invitación. Ingresa la clave de lector que recibiste para abrirlo.",
+   "label": "Clave de lector",
+   "show": "Mostrar clave",
+   "hide": "Ocultar clave",
+   "submit": "Abrir artículo",
+   "busy": "Verificando tu clave…",
+   "wrong": "Esa clave no funcionó",
+   "wrongBody": "Revisa que la pegaste completa. Si sigue fallando, pide una nueva invitación.",
+   "lockedTitle": "Demasiados intentos",
+   "lockedBody": "Por seguridad, el acceso desde esta conexión está en pausa. Podrás intentarlo de nuevo cuando termine el contador.",
+   "lockedHint": "para volver a intentar",
+   "noKey": "¿No tienes clave?",
+   "request": "Pedir una invitación",
+   "requestBody": "Cuéntame quién eres y qué te gustaría leer.",
+   "successEyebrow": "Acceso concedido",
+   "successTitle": "Bienvenido",
+   "successLead": "Abriendo el artículo. Tu sesión dura 12 horas en este dispositivo.",
+   "secure": "Conexión cifrada",
+   "back": "Volver a artículos privados",
+   "pitch": "Ideas que vale la pena",
+   "pitchEm": "compartir con cuidado.",
+   "pitchBody": "Borradores, marcos internos y notas que comparto con pocas personas antes de hacerlos públicos.",
+   "metaInvite": "Invitación",
+   "metaKey": "Clave personal",
+   "metaSession": "Sesión 12 h"
   }
  }
 }

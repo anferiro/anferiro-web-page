@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /private/
+Disallow: /unlock
 
 # AI / generative engine crawlers explicitly welcome
 User-agent: GPTBot
@@ -13,5 +15,7 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
+Disallow: /private/
+Disallow: /unlock
 
 Sitemap: https://anferiro.me/sitemap.xml

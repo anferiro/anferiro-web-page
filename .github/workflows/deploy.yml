@@ -28,6 +28,10 @@ jobs:
       - run: npm ci
       - run: npm audit --omit=dev --audit-level=high
       - run: npm run build
+        env:
+          # Salida admin_cognito de anferiro-infra (no son secretos: van al navegador).
+          NEXT_PUBLIC_ADMIN_DOMAIN: ${{ vars.ADMIN_COGNITO_DOMAIN }}
+          NEXT_PUBLIC_ADMIN_CLIENT_ID: ${{ vars.ADMIN_COGNITO_CLIENT_ID }}
       - uses: actions/upload-artifact@v4
         with:
           name: out

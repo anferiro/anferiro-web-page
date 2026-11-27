@@ -15,11 +15,31 @@ export const metadata: Metadata = {
   icons: { icon: '/img/favicon.png', apple: '/img/avatar_latest.png' },
   openGraph: {
     title: 'Andres Rincon · CTO',
-    description: 'I help teams build better software through AI, architecture, and principled leadership.',
+    description: "Transforming Latin America's payments industry on two pillars: security and AI.",
     images: ['/img/bio-photo.jpg'],
     url: 'https://anferiro.me',
     type: 'website',
   },
+};
+
+// The articles' JSON-LD points to this @id as their author.
+const personLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': 'https://anferiro.me/#me',
+      name: 'Andres Rincon',
+      alternateName: 'anferiro',
+      url: 'https://anferiro.me/',
+      image: 'https://anferiro.me/img/bio-photo.jpg',
+      jobTitle: 'CTO',
+      description: 'CTO in fintech (Colombia) with 20+ years as developer, architect and engineering leader. Writes about generative AI adoption, architecture design systems, knowledge graphs and principled leadership.',
+      knowsAbout: ['Generative AI', 'Software architecture', 'Architecture design systems', 'Knowledge graphs', 'Payments', 'Engineering leadership'],
+      sameAs: ['https://github.com/anferiro', 'https://www.linkedin.com/in/anferiro/', 'https://anferiro.medium.com', 'https://anferiro.substack.com', 'https://twitter.com/anferiro', 'https://instagram.com/anferiro'],
+    },
+    { '@type': 'WebSite', '@id': 'https://anferiro.me/#site', url: 'https://anferiro.me/', name: 'Andres Rincon', inLanguage: ['en', 'es'], publisher: { '@id': 'https://anferiro.me/#me' } },
+  ],
 };
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
@@ -32,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${sans.variable} ${mono.variable}`} data-theme="light" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>

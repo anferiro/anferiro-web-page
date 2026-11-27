@@ -9,6 +9,13 @@ Site: https://anferiro.me — available in English and Spanish.
 - [¿Cómo adoptar Inteligencia Artificial Generativa?](https://anferiro.me/articles/adopcion-ia-generativa.html): Spanish version of the above.
 - [Using AI to Generate Knowledge](https://anferiro.me/articles/using-ai-to-generate-knowledge.html): Deep research with a knowledge graph, Claude and Neo4j.
 - [Stop the Red Meeting Madness](https://anferiro.me/articles/red-meeting-madness.html): Strategies to protect your time from unnecessary meetings.
+- [Diagrams as Code](https://anferiro.medium.com/ba56be95ab48): Architecture diagrams written as code with Mingrammer, Docker and VS Code (Medium).
+- [Architecture Design System](https://medium.com/@anferiro/architecture-design-system-f24eb1b53638): Applying design systems to software architecture (Medium).
+- [Components of the Architecture Design System](https://medium.com/@anferiro/components-of-the-architecture-design-system-b6d018f2926e): The elements an ADS is built from (Medium).
+- [Architectural Knockout: Building Your Design System](https://medium.com/@anferiro/architectural-knockout-building-your-design-system-edbae5edc106): Building an ADS with everyday tools (Medium).
+
+## Apps
+- [Observer](https://observer.anferiro.me): watches the status pages of any provider, grouped into boards, compares them over time (availability, incidents, recovery) and notifies subscribed channels (email, Slack) of changes. Today it reads status pages; more sources are planned. In development.
 
 ## Elsewhere
 - [Medium](https://anferiro.medium.com)

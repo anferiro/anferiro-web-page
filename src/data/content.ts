@@ -127,3 +127,12 @@ export const contactLinks = [
   { label: 'Medium', href: 'https://anferiro.medium.com' },
   { label: 'Substack', href: 'https://open.substack.com/pub/anferiro' },
 ];
+
+// Artículos privados: aquí solo va el resumen público. El contenido completo vive en el bucket
+// privado (s3://anferiro-me-private/private/<slug>.html) y CloudFront lo entrega solo con clave.
+export type PrivateArticle = { slug: string; topic: Topic; date: string; title: string; overview: string };
+
+export const privateArticles: PrivateArticle[] = [
+  // Catálogo de skills: lo publica el repo anferiro-skills en s3://anferiro-me-private/private/skills/.
+  { slug: 'skills/', topic: 'ai', date: '2026-11-27', title: 'private.items.skills.title', overview: 'private.items.skills.overview' },
+];

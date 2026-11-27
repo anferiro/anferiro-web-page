@@ -36,6 +36,7 @@ function Mark() {
 
 const links = [
   { id: 'writing', key: 'nav.articles' },
+  { id: 'apps', key: 'nav.apps' },
   { id: 'about', key: 'nav.bio' },
   { id: 'contact', key: 'nav.contact' },
 ];

@@ -167,12 +167,7 @@
    "heading": "Private articles",
    "lead": "Shared with people who have a reader key.",
    "badge": "Private",
-   "items": {
-    "skills": {
-     "title": "Skills Hub",
-     "overview": "Curated agent skills (SKILL.md) for Claude Code and other agents: browse, read and download them, ready for ~/.claude/skills."
-    }
-   }
+   "items": {}
   },
   "unlock": {
    "eyebrow": "Invitation only",
@@ -373,12 +368,7 @@
    "heading": "Artículos privados",
    "lead": "Compartidos con quienes tienen una clave de lector.",
    "badge": "Privado",
-   "items": {
-    "skills": {
-     "title": "Skills Hub",
-     "overview": "Skills de agente curadas (SKILL.md) para Claude Code y otros agentes: explóralas, léelas y descárgalas listas para ~/.claude/skills."
-    }
-   }
+   "items": {}
   },
   "unlock": {
    "eyebrow": "Solo con invitación",

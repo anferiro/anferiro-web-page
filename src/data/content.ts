@@ -133,6 +133,5 @@ export const contactLinks = [
 export type PrivateArticle = { slug: string; topic: Topic; date: string; title: string; overview: string };
 
 export const privateArticles: PrivateArticle[] = [
-  // Catálogo de skills: lo publica el repo anferiro-skills en s3://anferiro-me-private/private/skills/.
-  { slug: 'skills/', topic: 'ai', date: '2026-11-27', title: 'private.items.skills.title', overview: 'private.items.skills.overview' },
+  // Vacío: la sección se oculta sola. Agregar aquí los artículos privados reales (claves en translations.json → private.items).
 ];
